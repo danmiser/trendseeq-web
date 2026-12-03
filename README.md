@@ -2,6 +2,8 @@
 
 Static website for TrendSeeq, LLC at https://www.trendseeq.com, hosted free on GitHub Pages.
 
+Push a change in git to the trendseeq-web repo, and it will automatically deploy to GitHub Pages.
+
 No build step: plain HTML and one stylesheet (`assets/css/site.css`).
 
 | Page | Path | Notes |
