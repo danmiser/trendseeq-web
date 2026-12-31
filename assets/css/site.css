@@ -46,6 +46,7 @@ body {
   display: flex; flex-direction: column; min-height: 100vh;
 }
 main { flex: 1; }
+[id] { scroll-margin-top: 84px; } /* links to a section stop below the fixed header */
 a { color: var(--link); text-underline-offset: 3px; }
 img { max-width: 100%; display: block; }
 h1, h2, h3 { line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 .5em; }

@@ -33,7 +33,7 @@
 
     <section class="block">
       <div class="wrap prose">
-        <p class="meta">Effective date: November 10, 2026</p>
+        <p class="meta">Effective date: December 31, 2026. This version adds FieldSeeq.</p>
         <p>This Privacy Policy explains how TrendSeeq, LLC ("TrendSeeq", "we", "us") handles information in our mobile applications (the "Apps") and on www.trendseeq.com (the "Site").</p>
 
         <div class="toc">
@@ -41,11 +41,12 @@
           <ul>
             <li><a href="#summary">Summary</a></li>
             <li><a href="#recipe-engineer">Recipe Engineer</a></li>
-            <li><a href="#gpslite">GpsLite</a></li>
-            <li><a href="#replymeme">ReplyMeme</a></li>
-            <li><a href="#cribbagescorer">CribbageScorer</a></li>
-            <li><a href="#jukejams">JukeJams</a></li>
+            <li><a href="#fieldseeq">FieldSeeq</a></li>
             <li><a href="#voxseeq">VoxSeeq</a></li>
+            <li><a href="#jukejams">JukeJams</a></li>
+            <li><a href="#replymeme">ReplyMeme</a></li>
+            <li><a href="#gpslite">GpsLite</a></li>
+            <li><a href="#cribbagescorer">CribbageScorer</a></li>
             <li><a href="#purchases">Purchases</a></li>
             <li><a href="#website">This website</a></li>
             <li><a href="#other">Children, security &amp; your rights</a></li>
@@ -56,10 +57,11 @@
         <h2 id="summary">Summary</h2>
         <ul>
           <li>We do not sell your personal information or use it for advertising.</li>
-          <li>Our Apps contain no advertising and no third-party analytics or tracking SDKs.</li>
-          <li>Recipe Engineer, GpsLite, CribbageScorer and JukeJams store your content only on your device. We never receive it.</li>
-          <li>ReplyMeme and VoxSeeq need online services to work. The sections below explain exactly what they send and where.</li>
-          <li>Device permissions (camera, location, motion, microphone, local network) are used only for the feature that asks for them.</li>
+          <li>Our Apps contain no advertising, and we don't track you across other companies' apps or websites.</li>
+          <li>FieldSeeq uses outside services for error reports, usage measurements and notifications. None of our other Apps contain third-party analytics or tracking SDKs.</li>
+          <li>Recipe Engineer, JukeJams, GpsLite and CribbageScorer store your content only on your device. We never receive it.</li>
+          <li>FieldSeeq, VoxSeeq and ReplyMeme need online services to work. The sections below explain exactly what they send and where.</li>
+          <li>Device permissions (camera, location, motion, microphone, local network, notifications) are used only for the feature that asks for them.</li>
         </ul>
 
         <h2 id="recipe-engineer">Recipe Engineer</h2>
@@ -70,12 +72,34 @@
           <li><strong>Sharing.</strong> When you share a recipe, it goes only where you choose to send it, using your device's share sheet.</li>
         </ul>
 
-        <h2 id="gpslite">GpsLite</h2>
+        <h2 id="fieldseeq">FieldSeeq</h2>
+        <p>FieldSeeq is a service for companies, on the web, iPhone and Android. Your company decides who has an account and what is entered, and we handle that information to run the service for them.</p>
         <ul>
-          <li><strong>Location</strong> is used while a tracking session is active, to anchor the starting point and to record a GPS reference path for comparison.</li>
-          <li><strong>Motion sensors</strong> (accelerometer, gyroscope and compass) are used to estimate movement.</li>
-          <li>Session data is stored in a database on your device and is never sent to us. You can delete sessions at any time in the App; uninstalling removes them all.</li>
-          <li><strong>Maps.</strong> The map is displayed using your platform's map service (Apple Maps on iOS, Google Maps on Android), which may receive map-tile requests for the area being viewed, subject to Apple's or Google's privacy policies.</li>
+          <li><strong>Your account.</strong> We store your name, email address, role, and the companies you belong to. Passwords are stored only in a protected form that can't be read back. Passkeys stay on your device or in your password manager; we store only the public half.</li>
+          <li><strong>Work information.</strong> We store what your company enters: tickets, tasks, notes, equipment, messages, and service locations with their contacts' names, phone numbers and email addresses. It is visible to people in your company according to their role. We also keep a history of who changed what, and when.</li>
+          <li><strong>On your phone.</strong> The App keeps an encrypted copy of your work so you can use it without a signal. We store your phone's name and model so your company can recognize it and remove its access.</li>
+          <li><strong>Notifications.</strong> If you allow them, Google's Firebase Cloud Messaging gives your installation an ID, which we use to tell you about new work and messages. iPhone notifications also pass through Apple. They can include a ticket number and due date, but not customer names, addresses or the text of messages.</li>
+          <li><strong>Error reports.</strong> When something breaks, a report goes to Sentry with technical details such as the app version, device model and what failed. We remove details such as email addresses from it. On the website, it can include a recording of the screen around the time of the error, with text hidden and images blocked.</li>
+          <li><strong>Usage and performance.</strong> Our server sends usage events (such as "a ticket was created" or "a screen was opened") to PostHog, and timing and reliability measurements to Grafana Cloud. Usage events carry random keys in place of your name, email address and company name. We can match those keys to an account, for example to delete its events.</li>
+          <li><strong>Location, camera, microphone and contacts.</strong> The App doesn't use any of them. Directions open in your phone's maps app, which receives the address you tapped.</li>
+          <li><strong>Service providers.</strong> Render and Neon host the service and its database in the United States, and SMTP2GO sends invitations and password resets. Along with those named above, they handle information only to provide their service to us. As with any online service, they can see your internet (IP) address when your device connects to them.</li>
+          <li><strong>Cookies.</strong> The FieldSeeq website uses cookies only to sign you in and keep your session secure. It has no advertising cookies. Your browser also remembers whether the menu is hidden, and a random number for the current visit that groups usage events.</li>
+          <li><strong>Access and deletion.</strong> Ask your company first, since it controls its records, or email us. Your company may need to keep records of completed work, including who did it.</li>
+        </ul>
+
+        <h2 id="voxseeq">VoxSeeq</h2>
+        <ul>
+          <li><strong>Account.</strong> VoxSeeq requires an account so friends can find you. We store your sign-in identifier, display name and your connections.</li>
+          <li><strong>Voice sample.</strong> With your permission, the microphone records a short voice sample. It is uploaded to VoxSeeq's server to create a voice profile used only to speak messages you send. We never use your voice for anything else, and never share or sell it.</li>
+          <li><strong>Messages</strong> you send are processed on VoxSeeq's server to generate audio for the recipients you choose.</li>
+          <li><strong>Deletion.</strong> You can delete your voice sample in the app at any time, or email us to delete your account and all associated data.</li>
+        </ul>
+
+        <h2 id="jukejams">JukeJams</h2>
+        <ul>
+          <li><strong>Nearby devices.</strong> JukeJams connects directly to nearby iPhones over Wi-Fi and Bluetooth to share the playlist. Your device name and song requests are visible to the other people in the session.</li>
+          <li><strong>Apple Music.</strong> Song search and playback use Apple's MusicKit, subject to <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Your Apple Music account details are never shared with us or other guests.</li>
+          <li>The playlist is cached only on your device. We do not operate servers for JukeJams.</li>
         </ul>
 
         <h2 id="replymeme">ReplyMeme</h2>
@@ -86,24 +110,17 @@
           <li><strong>Sharing.</strong> Memes go only where you choose to send them, using your device's share sheet.</li>
         </ul>
 
+        <h2 id="gpslite">GpsLite</h2>
+        <ul>
+          <li><strong>Location</strong> is used while a tracking session is active, to anchor the starting point and to record a GPS reference path for comparison.</li>
+          <li><strong>Motion sensors</strong> (accelerometer, gyroscope and compass) are used to estimate movement.</li>
+          <li>Session data is stored in a database on your device and is never sent to us. You can delete sessions at any time in the App; uninstalling removes them all.</li>
+          <li><strong>Maps.</strong> The map is displayed using your platform's map service (Apple Maps on iOS, Google Maps on Android), which may receive map-tile requests for the area being viewed, subject to Apple's or Google's privacy policies.</li>
+        </ul>
+
         <h2 id="cribbagescorer">CribbageScorer</h2>
         <ul>
           <li><strong>Camera.</strong> The camera is used to recognize playing cards. Recognition runs entirely on your device; images are not stored or sent anywhere.</li>
-        </ul>
-
-        <h2 id="jukejams">JukeJams</h2>
-        <ul>
-          <li><strong>Nearby devices.</strong> JukeJams connects directly to nearby iPhones over Wi-Fi and Bluetooth to share the playlist. Your device name and song requests are visible to the other people in the session.</li>
-          <li><strong>Apple Music.</strong> Song search and playback use Apple's MusicKit, subject to <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Your Apple Music account details are never shared with us or other guests.</li>
-          <li>The playlist is cached only on your device. We do not operate servers for JukeJams.</li>
-        </ul>
-
-        <h2 id="voxseeq">VoxSeeq</h2>
-        <ul>
-          <li><strong>Account.</strong> VoxSeeq requires an account so friends can find you. We store your sign-in identifier, display name and your connections.</li>
-          <li><strong>Voice sample.</strong> With your permission, the microphone records a short voice sample. It is uploaded to VoxSeeq's server to create a voice profile used only to speak messages you send. We never use your voice for anything else, and never share or sell it.</li>
-          <li><strong>Messages</strong> you send are processed on VoxSeeq's server to generate audio for the recipients you choose.</li>
-          <li><strong>Deletion.</strong> You can delete your voice sample in the app at any time, or email us to delete your account and all associated data.</li>
         </ul>
 
         <h2 id="purchases">Purchases</h2>
@@ -115,7 +132,7 @@
         <h2 id="other">Children, security &amp; your rights</h2>
         <p><strong>Children.</strong> Our Apps are not directed to children under 13, and we do not knowingly collect personal information from children.</p>
         <p><strong>Security.</strong> Data stored on your device is protected by your device's own security, such as your passcode and encryption. Data sent to online services is encrypted in transit (HTTPS).</p>
-        <p><strong>Your rights.</strong> Depending on where you live (for example, under the GDPR or California's CCPA/CPRA), you may have rights to access or delete personal information. For most of our Apps, there's nothing for us to provide or delete because your data stays on your device. For VoxSeeq, we will honor requests to access or delete your account and voice data. For any request, contact us below.</p>
+        <p><strong>Your rights.</strong> Depending on where you live (for example, under the GDPR or California's CCPA/CPRA), you may have rights to access or delete personal information. For most of our Apps, there's nothing for us to provide or delete because your data stays on your device. For FieldSeeq, see <a href="#fieldseeq">Access and deletion</a> above. For VoxSeeq, we will honor requests to access or delete your account and voice data. For any request, contact us below.</p>
         <p><strong>Consulting clients.</strong> Data handled as part of a consulting engagement is governed by that engagement's agreement, not this policy.</p>
 
         <h2 id="contact">Changes &amp; contact</h2>
